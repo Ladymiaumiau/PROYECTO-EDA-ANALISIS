@@ -37,7 +37,7 @@ El objetivo de este proyecto es aplicar los conocimientos del módulo Python for
 
 13. Visualización
 Creación de varios gráficos para responder preguntas sobre la campaña:
-• 	Histogramas de:
+	Histogramas de:
 - job
 - age
 - duration_clean
